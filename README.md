@@ -2,7 +2,7 @@
 
 # Hola, soy Ivan 👋
 
-### *"Pequeñas soluciones solucionan grandes problemas"*
+### *"Pequeñas soluciones para grandes problemas"*
 
 </div>
 
